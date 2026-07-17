@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Automatic Question Paper Generator Preview</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Segoe UI, Arial, sans-serif;
+      background: linear-gradient(135deg, #07111f, #13263d);
+      color: #fff;
+      padding: 24px;
+    }
+    .frame {
+      width: 940px;
+      height: 560px;
+      margin: auto;
+      background: linear-gradient(90deg, #0b1426 0%, #20314f 100%);
+      border-radius: 28px;
+      box-shadow: 0 22px 70px rgba(0,0,0,0.38);
+      overflow: hidden;
+      display: flex;
+      border: 1px solid rgba(255,255,255,0.12);
+    }
+    .left {
+      width: 44%;
+      padding: 46px 34px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .title {
+      font-size: 34px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .sub {
+      font-size: 16px;
+      color: #a8bccf;
+      margin-bottom: 24px;
+    }
+    .icon {
+      font-size: 110px;
+      margin: 12px 0 16px;
+    }
+    .right {
+      width: 56%;
+      padding: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .card {
+      width: 360px;
+      padding: 28px;
+      background: rgba(255,255,255,0.96);
+      color: #122033;
+      border-radius: 20px;
+      box-shadow: 0 18px 34px rgba(0,0,0,0.28);
+    }
+    .card h2 { margin: 0 0 6px; font-size: 24px; }
+    .card p { margin: 0 0 18px; color: #56606b; font-size: 13px; }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 12px; margin-bottom: 6px; color: #465261; }
+    .field input {
+      width: 100%; box-sizing: border-box; padding: 10px; border: 1px solid #c7d2de; border-radius: 10px; outline: none;
+    }
+    .btn {
+      width: 100%; padding: 11px; margin-top: 10px; border: none; border-radius: 10px; background: linear-gradient(135deg, #1e88e5, #0d47a1); color: white; font-weight: 700; cursor: pointer; box-shadow: 0 8px 16px rgba(30,136,229,0.2);
+    }
+    .btn.secondary { background: linear-gradient(135deg, #e7edf4, #d9e2ea); color: #23364d; margin-top: 8px; }
+    .footer {
+      margin-top: 12px; font-size: 12px; color: #7f8ea3; text-align: center;
+    }
+    .mini {
+      margin-top: 10px; font-size: 12px; color: #4c5d71; background: #eef4ff; border-radius: 8px; padding: 8px 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <div class="left">
+      <div class="title">Question Paper Hub</div>
+      <div class="sub">Create, store, and manage question papers automatically.</div>
+      <div class="icon">📚</div>
+      <div style="color:#9fb1c3; font-size:14px;">Secure login with animation-driven experience.</div>
+    </div>
+    <div class="right">
+      <div class="card">
+        <h2>Welcome Back</h2>
+        <p>Sign in to generate papers</p>
+        <div class="field">
+          <label>Username</label>
+          <input value="admin" />
+        </div>
+        <div class="field">
+          <label>Password</label>
+          <input type="password" value="password123" />
+        </div>
+        <div class="field" style="display:none">
+          <label>Email</label>
+          <input value="user@example.com" />
+        </div>
+        <div class="field" style="display:none">
+          <label>Phone</label>
+          <input value="9876543210" />
+        </div>
+        <button class="btn">Login</button>
+        <button class="btn secondary">Create New Account</button>
+        <div class="mini">Email and phone are required only while creating a new account.</div>
+        <div class="footer">Secure • Fast • Reliable</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
