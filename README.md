@@ -1,5 +1,30 @@
 # Automatic Question Paper Generation (Java)
 
+![Uploading Screenshot 2026-08-12 002236.png…]()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 This project is a Java Swing desktop application for generating question papers with:
 - animated login screen
 - SQL Server database connection
